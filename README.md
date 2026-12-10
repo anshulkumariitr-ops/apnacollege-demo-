@@ -1,3 +1,3 @@
 # apnacollege-demo-
-my first repository Git
-My name is Anshul
+This is my first repository .
+Author - Shradha (apna college )
